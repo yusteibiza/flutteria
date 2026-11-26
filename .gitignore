@@ -87,6 +87,7 @@
 **/*.pfx
 **/*.p12
 **/*.key
+**/.gitignore
 
 # ==========================================
 # Aplicaciones compiladas
