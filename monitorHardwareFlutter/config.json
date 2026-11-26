@@ -1,0 +1,118 @@
+{
+  "project": {
+    "name": "hardware-monitor",
+    "version": "1.0.0+1",
+    "description": "Monitor de hardware completo - CPU, RAM, disco, red, GPU",
+    "author": "Yuste",
+    "created": "2026-11-23",
+    "platforms": {
+      "web": true,
+      "windows": true,
+      "android": true,
+      "ios": true,
+      "linux": true
+    },
+    "targetPlatforms": {
+      "windows": {
+        "minOSVersion": 1862,
+        "requiredArchitectures": ["arm64-v8a", "x86_64"],
+        "bundleIdentifier": "com.hardware.monitor"
+      },
+      "macos": {
+        "minOSVersion": 10.15,
+        "requiredArchitectures": ["universal"],
+        "bundleIdentifier": "com.hardware.monitor"
+      },
+      "android": {
+        "minAPI": 26,
+        "minSdk": 24,
+        "requiresAndroid": true,
+        "minAppVersion": "1.0.0",
+        "usesKotlin": false
+      },
+      "ios": {
+        "minOSVersion": 13.0,
+        "requiredArchitectures": ["arm64-v8a", "x86_64"],
+        "bundleIdentifier": "com.hardware.monitor"
+      }
+    }
+  },
+  "uiConfiguration": {
+    "darkModeEnabled": true,
+    "primaryColor": "#6200ea",
+    "secondaryColor": "#a855f7",
+    "tertiaryColor": "#d8b4fe",
+    "accentColor": "#3b82f6",
+    "cardRadius": 16,
+    "shadowOpacity": 0.1,
+    "elevation": 4,
+    "fontFamily": "Inter, system-ui, sans-serif",
+    "fontSizeMedium": 14,
+    "fontSizeLarge": 16,
+    "fontSizeExtraLarge": 20,
+    "fontSizeHuge": 32,
+    "textColorDefault": "#ffffff",
+    "textColorSecondary": "#a855f7",
+    "textColorHighlight": "#d8b4fe"
+  },
+  "database": {
+    "type": "localStorage",
+    "name": "hardware_monitor.db",
+    "schemaVersion": 2,
+    "backupEnabled": true,
+    "autoBackupInterval": "daily",
+    "maxBackupSize": "100mb"
+  },
+  "notifications": {
+    "enabled": false,
+    "channels": ["system_notifications"],
+    "soundOnBattery": true,
+    "vibrateOnLowBattery": false,
+    "allowBadgeUpdates": true,
+    "allowSoundUpdates": true
+  },
+  "analytics": {
+    "collectData": true,
+    "anonymizeUser": false,
+    "debugMode": false,
+    "trackEvents": ["hardware_check", "data_updated", "device_changed"]
+  },
+  "security": {
+    "encryptionEnabled": true,
+    "keySize": 256,
+    "algorithm": "AES-256-CBC",
+    "sslEnabled": true,
+    "tlsVersion": "TLS_1.3"
+  },
+  "buildConfiguration": {
+    "releaseMode": true,
+    "appName": "Hardware Monitor Flutter",
+    "icon": "assets/icons/app_icon.png",
+    "splashScreen": "assets/splashscreen.css",
+    "logoUrl": "",
+    "webThemeColor": "#6200ea"
+  },
+  "permissionsRequest": {
+    "devicePermission": true,
+    "storageRead": false,
+    "storageWrite": false,
+    "networkAccess": true,
+    "audio": false,
+    "location": false,
+    "microphone": false,
+    "camera": false
+  },
+  "features": {
+    "cpuMonitoring": true,
+    "ramMonitoring": true,
+    "diskMonitoring": true,
+    "networkMonitoring": true,
+    "gpuMonitoring": false,
+    "batteryMonitoring": true,
+    "activityHistory": true,
+    "systemSettings": true,
+    "multiDeviceSupport": true,
+    "realTimeUpdates": true,
+    "offlineSupport": true
+  }
+}

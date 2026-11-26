@@ -1,0 +1,3 @@
+[submodule "flutter"]
+    path = C:/Users/Yuste/Programacion/Flutter/IA/monitorHardwareFlutter/flutter_tools
+    url = https://github.com/flutter/flutter.git

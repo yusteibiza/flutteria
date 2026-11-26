@@ -1,0 +1,151 @@
+{
+  "tiles": [
+    {
+      "id": "cpu_tile",
+      "name": "CPU Monitor Card",
+      "color": "rgba(98, 0, 234, 0.15)",
+      "borderColor": "rgba(98, 0, 234, 0.5)",
+      "icon": "cpu",
+      "label": "% CPU Usage",
+      "tooltip": "Current CPU utilization percentage",
+      "maxValue": 100,
+      "minValue": 0,
+      "unit": "%"
+    },
+    {
+      "id": "ram_tile",
+      "name": "RAM Monitor Card",
+      "color": "rgba(98, 0, 234, 0.15)",
+      "borderColor": "rgba(98, 0, 234, 0.5)",
+      "icon": "memory",
+      "label": "% RAM Usage",
+      "tooltip": "Current memory usage percentage",
+      "maxValue": 100,
+      "minValue": 0,
+      "unit": "%"
+    },
+    {
+      "id": "disk_tile",
+      "name": "Disk Monitor Card",
+      "color": "rgba(98, 0, 234, 0.15)",
+      "borderColor": "rgba(98, 0, 234, 0.5)",
+      "icon": "disk_full",
+      "label": "% Disk Space",
+      "tooltip": "Current storage usage percentage",
+      "maxValue": 100,
+      "minValue": 0,
+      "unit": "%"
+    },
+    {
+      "id": "net_tile",
+      "name": "Network Monitor Card",
+      "color": "rgba(98, 0, 234, 0.15)",
+      "borderColor": "rgba(98, 0, 234, 0.5)",
+      "icon": "network",
+      "label": "Net Speed",
+      "tooltip": "Network I/O speed (Mbps)",
+      "maxValue": null,
+      "minValue": null,
+      "unit": "Mbps"
+    },
+    {
+      "id": "gpu_tile",
+      "name": "GPU Monitor Card",
+      "color": "rgba(98, 0, 234, 0.15)",
+      "borderColor": "rgba(98, 0, 234, 0.5)",
+      "icon": "graphics",
+      "label": "% GPU Usage",
+      "tooltip": "Current GPU utilization percentage",
+      "maxValue": 100,
+      "minValue": 0,
+      "unit": "%"
+    },
+    {
+      "id": "battery_tile",
+      "name": "Battery Monitor Card",
+      "color": "rgba(98, 0, 234, 0.15)",
+      "borderColor": "rgba(98, 0, 234, 0.5)",
+      "icon": "battery_charging_full",
+      "label": "% Battery Level",
+      "tooltip": "Current battery charge percentage",
+      "maxValue": 100,
+      "minValue": 0,
+      "unit": "%"
+    },
+    {
+      "id": "activity_tile",
+      "name": "Activity Log Card",
+      "color": "rgba(98, 0, 234, 0.15)",
+      "borderColor": "rgba(98, 0, 234, 0.5)",
+      "icon": "history",
+      "label": "Recent Activity",
+      "tooltip": "Latest system event log",
+      "maxValue": null,
+      "minValue": null
+    }
+  ],
+  "animations": {
+    "cardSlideIn": {
+      "duration": 300,
+      "curve": "easeOutQuart",
+      "stagger": 50,
+      "delay": 0
+    },
+    "metricPopIn": {
+      "duration": 200,
+      "curve": "easeInOutQuad"
+    },
+    "cardAppear": {
+      "type": "scale",
+      "scaleValue": 1.0,
+      "axis": "vertical"
+    }
+  },
+  "hoverEffects": [
+    {
+      "trigger": "pointerover",
+      "transform": "translateX(8px)",
+      "scale": 1.05,
+      "shadowScale": true,
+      "shadowAlpha": 0.2,
+      "transitionDuration": 300
+    },
+    {
+      "trigger": "pointerout",
+      "transform": "translateX(8px)",
+      "scale": 1.0,
+      "shadowScale": false
+    }
+  ],
+  "defaultColors": {
+    "primary": "#6200ea",
+    "secondary": "#a855f7",
+    "accent": "#d8b4fe",
+    "success": "#10b981",
+    "error": "#ef4444",
+    "warning": "#f59e0b",
+    "info": "#3b82f6"
+  },
+  "defaultTypography": {
+    "primaryFontFamily": "Inter, system-ui, sans-serif",
+    "titleSize": 24,
+    "subtitleSize": 16,
+    "labelSize": 14,
+    "unitText": "medium"
+  },
+  "layoutRules": {
+    "maxContainerWidth": 1000,
+    "cardMinHeight": 320,
+    "gapBetweenCards": 20,
+    "gridColumns": {
+      "small": 1,
+      "medium": 2,
+      "large": 3,
+      "xLarge": 4
+    },
+    "spacing": {
+      "topPadding": "sm",
+      "bottomPadding": "md"
+    }
+  }
+}

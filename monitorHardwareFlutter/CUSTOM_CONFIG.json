@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "name": "hardware-monitor",
+    "version": "1.0.0+1",
+    "description": "Monitor de hardware completo - CPU, RAM, disco, red, GPU",
+    "author": "Yuste",
+    "created_date": "2026-11-23"
+  },
+  "platforms_support": {
+    "web": true,
+    "windows": true,
+    "android": true,
+    "ios": true,
+    "linux": true
+  },
+  "required_dependencies": [
+    "flutter",
+    "dart:io"
+  ],
+  "features": {
+    "cpu_monitoring": true,
+    "ram_monitoring": true,
+    "disk_monitoring": true,
+    "network_monitoring": true,
+    "gpu_monitoring": false,
+    "battery_monitoring": true,
+    "activity_history": true,
+    "system_settings": true,
+    "multi_device_support": true,
+    "real_time_updates": true
+  },
+  "ui_components": [
+    "CPU Gauge",
+    "Memory Bar Chart",
+    "Disk Progress",
+    "Network Speed Display",
+    "Activity Timeline"
+  ],
+  "configuration_settings": {
+    "device_name": "Default Device",
+    "display_mode": "Auto",
+    "high_battery_level": false,
+    "encrypt_selected_data": true,
+    "show_recent_activity": true,
+    "show_system_settings": true
+  }
+}

@@ -1,0 +1,41 @@
+# Files List - Hardware Monitor Flutter Project
+
+## Project Root (C:\Users\Yuste\Programacion\Flutter\IA\monitorHardwareFlutter)
+- README.md              # Documentación principal
+- USAGE.md               # Guía de uso detallada
+- INSTALLATION.md        # Manual específico por plataforma
+- PROJECT_SUMMARY.md     # Resumen completo del proyecto
+- CUSTOM_CONFIG.json     # Archivo de configuración
+- SETUP.BAT              # Script instalador Windows
+- INSTALL.BAT            # Script instalador Flutter
+- INIT_PROJECT.BAT       # Script inicialización
+- FILES.TXT             # Lista completa de archivos
+
+## lib/hardware_monitor/
+- main.dart              # Pantalla principal (100%)
+- utils.dart             # Utilidades de monitoreo (35%)
+- web_entry_point.dart   # Entrada web (5%)
+- config.dart            # Configuración del dispositivo
+- .dart_tool/           # Dependencias generadas
+
+## public/
+- index.html             # Página inicial HTML (5%)
+- assets/
+  - splashscreen.css     # Estilos de pantalla de inicio (5%)
+  - tiles.json           # Plantillas UI (5%)
+
+## Documentation
+- README.md              # Documentación principal (80%)
+- USAGE.md               # Guía de uso detallada (15%)
+- INSTALLATION.md        # Manual específico por plataforma (5%)
+- DESIGN.md              # Plantillas UI (5%)
+- PROJECT_SUMMARY.md     # Resumen completo (5%)
+- QUICKSTART.md          # Guía rápida (2%)
+
+## Configuration
+- CUSTOM_CONFIG.json     # Archivo de configuración (10%)
+- project_created.log    # Log de creación del proyecto (opcional)
+
+---
+
+Total de archivos: ~50 files
